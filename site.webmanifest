@@ -1,0 +1,16 @@
+{
+  "name": "VRS Soluções e Pintura",
+  "short_name": "VRS",
+  "description": "Pintura, drywall, preparo de paredes e texturas no litoral norte de Santa Catarina.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#ffb81c",
+  "theme_color": "#ffb81c",
+  "icons": [
+    { "src": "img/icone.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "img/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icone-mascara-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
